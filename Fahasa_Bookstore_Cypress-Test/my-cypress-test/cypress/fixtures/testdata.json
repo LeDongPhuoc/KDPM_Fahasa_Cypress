@@ -1,0 +1,324 @@
+{
+  "Register": [
+    {
+      "id": "TC_REG_01",
+      "description": "Đăng ký hợp lệ",
+      "data": {
+        "name": "ThienPhu27",
+        "email": "user@gmail.com",
+        "password": "Abc@1234",
+        "confirm": "Abc@1234"
+      }
+    },
+    {
+      "id": "TC_REG_02",
+      "description": "Email sai định dạng",
+      "data": {
+        "name": "ThienPhu2708",
+        "email": "usergmail.com",
+        "password": "Abc@1234",
+        "confirm": "Abc@1234"
+      }
+    },
+    {
+      "id": "TC_REG_03",
+      "description": "Email đã tồn tại",
+      "data": {
+        "name": "Thienphu27082005",
+        "email": "user@gmail.com",
+        "password": "Abc@1234",
+        "confirm": "Abc@1234"
+      }
+    },
+    {
+      "id": "TC_REG_04",
+      "description": "Password dưới 8 ký tự",
+      "data": {
+        "name": "ThienPhu20052708",
+        "email": "phu123@gmail.com",
+        "password": "Abc@123",
+        "confirm": "Abc@123"
+      }
+    },
+    {
+      "id": "TC_REG_05",
+      "description": "Confirm password không khớp",
+      "data": {
+        "name": "Thienphu27000",
+        "email": "user123@gmail.com",
+        "password": "Abc@1234",
+        "confirm": "Abc@12345678"
+      }
+    },
+    {
+      "id": "TC_REG_06",
+      "description": "Tên hiển thị chỉ là số ",
+      "data": {
+        "name": "123456789",
+        "email": "user123@gmail.com",
+        "password": "Abc@12345678",
+        "confirm": "Abc@12345678"
+      }
+    },
+    {
+      "id": "TC_REG_07",
+      "description": "Bỏ trống dữ liệu",
+      "data": {
+        "name": "",
+        "email": "",
+        "password": "",
+        "confirm": ""
+      }
+    },
+    {
+      "id": "TC_REG_08",
+      "description": "Password thiếu chữ in hoa",
+      "data": {
+        "name": "Thienphu27000",
+        "email": "user123@gmail.com",
+        "password": "abc@1234",
+        "confirm": "abc@1234"
+      }
+    },
+    {
+      "id": "TC_REG_09",
+      "description": "Password thiếu ký tự đặc biệt",
+      "data": {
+        "name": "Thienphu27000",
+        "email": "user123@gmail.com",
+        "password": "abc1234",
+        "confirm": "abc1234"
+      }
+    },
+    {
+      "id": "TC_REG_10",
+      "description": "Password thiếu chữ số",
+      "data": {
+        "name": "Thienphu27000",
+        "email": "user123@gmail.com",
+        "password": "Abc@defg",
+        "confirm": "Abc@defg"
+      }
+    },
+    {
+      "id": "TC_REG_11",
+      "description": "Password đúng 8 ký tự – boundary tối thiểu",
+      "data": {
+        "name": "Thienphu27000",
+        "email": "user123@gmail.com",
+        "password": "Abc@1234",
+        "confirm": "Abc@1234"
+      }
+    }
+  ],
+  "Login": [
+    {
+      "id": "TC_LOGIN_01",
+      "description": "Đăng nhập hợp lệ",
+      "data": {
+        "email": "user@gmail.com",
+        "password": "Abc@1234"
+      }
+    },
+    {
+      "id": "TC_LOGIN_02",
+      "description": "Sai password",
+      "data": {
+        "email": "user@gmail.com",
+        "password": "Abc@123456789"
+      }
+    },
+    {
+      "id": "TC_LOGIN_03",
+      "description": "Email không tồn tại",
+      "data": {
+        "email": "user999@gmail.com",
+        "password": "Abc@1234"
+      }
+    },
+    {
+      "id": "TC_LOGIN_04",
+      "description": "Email sai format",
+      "data": {
+        "email": "user@zaho.vn",
+        "password": "Abc@1234"
+      }
+    },
+    {
+      "id": "TC_LOGIN_05",
+      "description": "Bỏ trống dữ liệu",
+      "data": {
+        "email": "",
+        "password": ""
+      }
+    },
+    {
+      "id": "TC_LOGIN_06",
+      "description": "SQL Injection trong email",
+      "data": {
+        "email": " OR '1'='1",
+        "password": "Abc@1234"
+      }
+    },
+    {
+      "id": "TC_LOGIN_07",
+      "description": "Password bỏ trống (email hợp lệ)",
+      "data": {
+        "email": "user@gmail.com",
+        "password": ""
+      }
+    }
+  ],
+  "Search": [
+    {
+      "id": "TC_SEARCH_01",
+      "description": "Tìm kiếm hợp lệ",
+      "keyword": "Doraemon"
+    },
+    {
+      "id": "TC_SEARCH_02",
+      "description": "Không tìm thấy",
+      "keyword": "abcxyz123"
+    },
+    {
+      "id": "TC_SEARCH_03",
+      "description": "Ký tự đặc biệt",
+      "keyword": "@#$%^"
+    },
+    {
+      "id": "TC_SEARCH_04",
+      "description": "Bỏ trống ô search",
+      "keyword": ""
+    },
+    {
+      "id": "TC_SEARCH_05",
+      "description": "Keyword quá dài (>100 ký tự)",
+      "keyword": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "id": "TC_SEARCH_06",
+      "description": "Keyword là chuỗi số",
+      "keyword": "123"
+    }
+  ],
+  "Cart": [
+    {
+      "id": "TC_CART_01",
+      "description": "Thêm 1 sản phẩm vào giỏ",
+      "product": "Product A"
+    },
+    {
+      "id": "TC_CART_02",
+      "description": "Cập nhật quantity hợp lệ",
+      "quantity": 2
+    },
+    {
+      "id": "TC_CART_03",
+      "description": "Quantity âm",
+      "quantity": -1
+    },
+    {
+      "id": "TC_CART_04",
+      "description": "Quantity bằng 0",
+      "quantity": 0
+    },
+    {
+      "id": "TC_CART_05",
+      "description": "Xóa sản phẩm",
+      "product": "Product A"
+    },
+    {
+      "id": "TC_CART_06",
+      "description": "Giỏ hàng rỗng",
+      "state": "Empty Cart"
+    },
+    {
+      "id": "TC_CART_07",
+      "description": "Thêm sản phẩm khi chưa đăng nhập",
+      "state": "Unauthenticated"
+    },
+    {
+      "id": "TC_CART_08",
+      "description": "Thêm sản phẩm đã có trong giỏ",
+      "product": "Product A",
+      "quantity": 1
+    },
+    {
+      "id": "TC_CART_09",
+      "description": "Quantity rất lớn – boundary trên",
+      "quantity": 9999
+    }
+  ],
+  "Order": [
+    {
+      "id": "TC_ORDER_01",
+      "description": "Đặt hàng hợp lệ – kiểm tra lưu DB",
+      "data": {
+        "name": "Phu",
+        "phone": "0987654321",
+        "address": "Quận 1, TP.HCM",
+        "method": "COD"
+      }
+    },
+    {
+      "id": "TC_ORDER_02",
+      "description": "Thiếu địa chỉ",
+      "data": {
+        "name": "Phu",
+        "phone": "0987654321",
+        "address": "",
+        "method": "COD"
+      }
+    },
+    {
+      "id": "TC_ORDER_03",
+      "description": "Sai số điện thoại",
+      "data": {
+        "name": "Phu",
+        "phone": "0987654321AA",
+        "address": "Quận 1, TP.HCM",
+        "method": "COD"
+      }
+    },
+    {
+      "id": "TC_ORDER_04",
+      "description": "Cart rỗng",
+      "state": "Empty Cart"
+    },
+    {
+      "id": "TC_ORDER_05",
+      "description": "Session timeout",
+      "state": "Timeout Session"
+    },
+    {
+      "id": "TC_ORDER_06",
+      "description": "Thanh toán thất bại",
+      "state": "Invalid Payment"
+    },
+    {
+      "id": "TC_ORDER_07",
+      "description": "Đặt hàng thành công – kiểm tra redirect",
+      "state": "Valid Checkout"
+    },
+    {
+      "id": "TC_ORDER_08",
+      "description": "SĐT thiếu số (9 chữ số) – boundary dưới",
+      "data": {
+        "name": "Phu",
+        "phone": "098765432",
+        "address": "Quận 1, TP.HCM",
+        "method": "COD"
+      }
+    },
+    {
+      "id": "TC_ORDER_09",
+      "description": "Địa chỉ quá ngắn – boundary",
+      "data": {
+        "name": "Phu",
+        "phone": "0987654321",
+        "address": "a",
+        "method": "COD"
+      }
+    }
+  ]
+}

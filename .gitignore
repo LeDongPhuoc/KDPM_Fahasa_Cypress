@@ -1,0 +1,19 @@
+# General / IDE
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# Node.js
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# .NET / C#
+**/[Oo]bj/
+**/[Bb]in/
+**/publish/
+appsettings.Development.json
